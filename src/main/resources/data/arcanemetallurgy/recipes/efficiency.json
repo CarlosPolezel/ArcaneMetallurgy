@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " O ",
+    "HBH",
+    " O "
+  ],
+  "key": {
+    "B": {
+      "item": "arcanemetallurgy:basic"
+    },
+    "H": {
+      "item": "arcanemetallurgy:coil"
+    },
+    "O": {
+      "item": "minecraft:gold_ingot"
+    }
+  },
+  "result": {
+    "item": "arcanemetallurgy:efficiency"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": [
+    {
+      "item": "arcanemetallurgy:raw_lead"
+    },
+    {
+      "item": "arcanemetallurgy:lead_ore"
+    },
+    {
+      "item": "arcanemetallurgy:deepslate_lead_ore"
+    }
+  ],
+  "result": "arcanemetallurgy:lead_ingot",
+  "experience": 0.7,
+  "cookingtime": 100
+}

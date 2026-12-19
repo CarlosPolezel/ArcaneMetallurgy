@@ -1,0 +1,20 @@
+{
+  "type": "arcanemetallurgy:mixing",
+  "tier": "mixer",
+  "input": {
+    "item": "minecraft:redstone",
+    "count": 1
+  },
+  "second": {
+    "item": "minecraft:quartz",
+    "count": 1
+  },
+  "fluid": {
+    "id": "minecraft:water",
+    "amount": 1000
+  },
+  "result": {
+    "fluid": "arcanemetallurgy:solution",
+    "amount": 1000
+  }
+}

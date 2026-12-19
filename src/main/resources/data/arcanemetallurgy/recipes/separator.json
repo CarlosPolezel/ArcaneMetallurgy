@@ -1,0 +1,28 @@
+{
+  "type": "arcanemetallurgy:evolution",
+  "pattern": [
+    "FBF",
+    "MKM",
+    "CCC"
+  ],
+  "key": {
+    "B": {
+      "item": "arcanemetallurgy:basic"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "F": {
+      "item": "minecraft:iron_ingot"
+    },
+    "K": {
+      "item": "arcanemetallurgy:crusher"
+    },
+    "M": {
+      "item": "arcanemetallurgy:motor"
+    }
+  },
+  "result": {
+    "item": "arcanemetallurgy:separator"
+  }
+}

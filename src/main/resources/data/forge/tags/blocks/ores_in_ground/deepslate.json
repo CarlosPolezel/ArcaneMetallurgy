@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "arcanemetallurgy:deepslate_tin_ore",
+    "arcanemetallurgy:deepslate_aluminum_ore",
+    "arcanemetallurgy:deepslate_lead_ore",
+    "arcanemetallurgy:deepslate_silver_ore",
+    "arcanemetallurgy:deepslate_bismuth_ore",
+    "arcanemetallurgy:deepslate_mercury_ore",
+    "arcanemetallurgy:deepslate_titanium_ore",
+    "arcanemetallurgy:deepslate_tungsten_ore",
+    "arcanemetallurgy:deepslate_platinum_ore"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "H2H",
+    " V "
+  ],
+  "key": {
+    "2": {
+      "item": "arcanemetallurgy:parallel2"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "H": {
+      "item": "arcanemetallurgy:coil"
+    },
+    "V": {
+      "item": "arcanemetallurgy:advanced"
+    }
+  },
+  "result": {
+    "item": "arcanemetallurgy:parallel3"
+  }
+}

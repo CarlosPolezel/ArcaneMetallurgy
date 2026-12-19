@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "arcanemetallurgy:item/tin_relic_4"
+  }
+}

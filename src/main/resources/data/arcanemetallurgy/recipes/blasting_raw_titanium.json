@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": [
+    {
+      "item": "arcanemetallurgy:raw_titanium"
+    },
+    {
+      "item": "arcanemetallurgy:titanium_ore"
+    },
+    {
+      "item": "arcanemetallurgy:deepslate_titanium_ore"
+    }
+  ],
+  "result": "arcanemetallurgy:titanium_ingot",
+  "experience": 0.7,
+  "cookingtime": 100
+}

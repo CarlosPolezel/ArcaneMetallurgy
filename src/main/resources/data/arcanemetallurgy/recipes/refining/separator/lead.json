@@ -1,0 +1,12 @@
+{
+  "type": "arcanemetallurgy:refining",
+  "tier": "separator",
+  "input": {
+    "tag": "forge:raw_materials/lead"
+  },
+  "result": {
+    "item": "arcanemetallurgy:lead_dust"
+  },
+  "ingot": "arcanemetallurgy:lead_ingot",
+  "priority": 0
+}

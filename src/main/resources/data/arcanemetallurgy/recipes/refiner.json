@@ -1,0 +1,25 @@
+{
+  "type": "arcanemetallurgy:evolution",
+  "pattern": [
+    "GDG",
+    "VSV",
+    "GDG"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "S": {
+      "item": "arcanemetallurgy:separator"
+    },
+    "V": {
+      "item": "arcanemetallurgy:advanced"
+    }
+  },
+  "result": {
+    "item": "arcanemetallurgy:refiner"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "arcanemetallurgy:refining",
+  "tier": "separator",
+  "input": {
+    "tag": "forge:raw_materials/copper"
+  },
+  "result": {
+    "item": "arcanemetallurgy:copper_dust"
+  },
+  "ingot": "minecraft:copper_ingot"
+}

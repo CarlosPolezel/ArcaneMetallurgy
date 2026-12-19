@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C",
+    "X",
+    "E"
+  ],
+  "key": {
+    "C": {
+      "item": "arcanemetallurgy:advanced"
+    },
+    "X": {
+      "item": "minecraft:amethyst_block"
+    },
+    "E": {
+      "item": "arcanemetallurgy:frame"
+    }
+  },
+  "result": {
+    "item": "arcanemetallurgy:activation"
+  }
+}

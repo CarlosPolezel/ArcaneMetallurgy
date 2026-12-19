@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "arcanemetallurgy:lead_dust"
+  },
+  "result": "arcanemetallurgy:lead_ingot",
+  "experience": 0,
+  "cookingtime": 200
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "arcanemetallurgy:item/mercury_ingot"
+  }
+}

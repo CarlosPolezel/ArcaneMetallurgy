@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " R ",
+    "QMQ",
+    " R "
+  ],
+  "key": {
+    "M": {
+      "item": "arcanemetallurgy:motor"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "arcanemetallurgy:speed"
+  }
+}

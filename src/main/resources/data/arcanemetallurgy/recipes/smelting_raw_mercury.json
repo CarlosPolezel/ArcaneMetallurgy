@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": [
+    {
+      "item": "arcanemetallurgy:raw_mercury"
+    },
+    {
+      "item": "arcanemetallurgy:mercury_ore"
+    },
+    {
+      "item": "arcanemetallurgy:deepslate_mercury_ore"
+    }
+  ],
+  "result": "arcanemetallurgy:mercury_ingot",
+  "experience": 0.7,
+  "cookingtime": 200
+}

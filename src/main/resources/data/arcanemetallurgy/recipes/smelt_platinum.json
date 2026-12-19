@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "arcanemetallurgy:platinum_dust"
+  },
+  "result": "arcanemetallurgy:platinum_ingot",
+  "experience": 0,
+  "cookingtime": 200
+}

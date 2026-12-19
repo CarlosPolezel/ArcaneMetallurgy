@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C",
+    "X",
+    "E"
+  ],
+  "key": {
+    "C": {
+      "item": "arcanemetallurgy:elite"
+    },
+    "X": {
+      "item": "minecraft:enchanting_table"
+    },
+    "E": {
+      "item": "arcanemetallurgy:frame"
+    }
+  },
+  "result": {
+    "item": "arcanemetallurgy:altar"
+  }
+}

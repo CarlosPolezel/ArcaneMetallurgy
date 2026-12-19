@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "arcanemetallurgy:titanium_dust"
+  },
+  "result": "arcanemetallurgy:titanium_ingot",
+  "experience": 0,
+  "cookingtime": 200
+}

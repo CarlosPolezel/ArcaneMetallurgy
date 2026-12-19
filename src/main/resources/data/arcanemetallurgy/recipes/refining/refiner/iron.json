@@ -1,0 +1,11 @@
+{
+  "type": "arcanemetallurgy:refining",
+  "tier": "refiner",
+  "input": {
+    "tag": "forge:raw_materials/iron"
+  },
+  "result": {
+    "item": "arcanemetallurgy:iron_dust"
+  },
+  "ingot": "minecraft:iron_ingot"
+}

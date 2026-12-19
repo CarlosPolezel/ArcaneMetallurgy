@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": [
+    {
+      "item": "arcanemetallurgy:raw_platinum"
+    },
+    {
+      "item": "arcanemetallurgy:platinum_ore"
+    },
+    {
+      "item": "arcanemetallurgy:deepslate_platinum_ore"
+    }
+  ],
+  "result": "arcanemetallurgy:platinum_ingot",
+  "experience": 0.7,
+  "cookingtime": 200
+}

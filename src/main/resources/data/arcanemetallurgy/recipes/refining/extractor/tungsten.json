@@ -1,0 +1,12 @@
+{
+  "type": "arcanemetallurgy:refining",
+  "tier": "extractor",
+  "input": {
+    "tag": "forge:raw_materials/tungsten"
+  },
+  "result": {
+    "item": "arcanemetallurgy:tungsten_dust"
+  },
+  "ingot": "arcanemetallurgy:tungsten_ingot",
+  "priority": 0
+}

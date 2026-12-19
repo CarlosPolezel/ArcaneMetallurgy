@@ -1,0 +1,22 @@
+{
+  "type": "arcanemetallurgy:refining",
+  "tier": "crusher",
+  "input": {
+    "tag": "forge:raw_materials/uranium"
+  },
+  "result": {
+    "item": "mekanism:dust_uranium"
+  },
+  "ingot": "mekanism:ingot_uranium",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "mekanism:dust_uranium"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "mekanism:ingot_uranium"
+    }
+  ],
+  "priority": 0
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "arcanemetallurgy:item/tungsten_relic"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "arcanemetallurgy:form": 1
+      },
+      "model": "arcanemetallurgy:item/tungsten_relic_1"
+    },
+    {
+      "predicate": {
+        "arcanemetallurgy:form": 2
+      },
+      "model": "arcanemetallurgy:item/tungsten_relic_2"
+    },
+    {
+      "predicate": {
+        "arcanemetallurgy:form": 3
+      },
+      "model": "arcanemetallurgy:item/tungsten_relic_3"
+    },
+    {
+      "predicate": {
+        "arcanemetallurgy:form": 4
+      },
+      "model": "arcanemetallurgy:item/tungsten_relic_4"
+    }
+  ]
+}

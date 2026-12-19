@@ -1,0 +1,12 @@
+{
+  "type": "arcanemetallurgy:refining",
+  "tier": "refiner",
+  "input": {
+    "tag": "forge:raw_materials/tin"
+  },
+  "result": {
+    "item": "arcanemetallurgy:tin_dust"
+  },
+  "ingot": "arcanemetallurgy:tin_ingot",
+  "priority": 0
+}

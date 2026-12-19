@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": [
+    {
+      "item": "arcanemetallurgy:raw_tungsten"
+    },
+    {
+      "item": "arcanemetallurgy:tungsten_ore"
+    },
+    {
+      "item": "arcanemetallurgy:deepslate_tungsten_ore"
+    }
+  ],
+  "result": "arcanemetallurgy:tungsten_ingot",
+  "experience": 0.7,
+  "cookingtime": 100
+}

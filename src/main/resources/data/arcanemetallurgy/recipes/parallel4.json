@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "L3L",
+    " N "
+  ],
+  "key": {
+    "3": {
+      "item": "arcanemetallurgy:parallel3"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "L": {
+      "item": "arcanemetallurgy:elite"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "item": "arcanemetallurgy:parallel4"
+  }
+}

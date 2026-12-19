@@ -1,0 +1,12 @@
+{
+  "type": "arcanemetallurgy:refining",
+  "tier": "crusher",
+  "input": {
+    "tag": "forge:raw_materials/titanium"
+  },
+  "result": {
+    "item": "arcanemetallurgy:titanium_dust"
+  },
+  "ingot": "arcanemetallurgy:titanium_ingot",
+  "priority": 0
+}

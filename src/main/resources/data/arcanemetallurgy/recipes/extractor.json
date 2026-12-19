@@ -1,0 +1,31 @@
+{
+  "type": "arcanemetallurgy:evolution",
+  "pattern": [
+    "HDH",
+    "LTL",
+    "ONO"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "H": {
+      "item": "arcanemetallurgy:coil"
+    },
+    "L": {
+      "item": "arcanemetallurgy:elite"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "O": {
+      "item": "minecraft:gold_ingot"
+    },
+    "T": {
+      "item": "arcanemetallurgy:refiner"
+    }
+  },
+  "result": {
+    "item": "arcanemetallurgy:extractor"
+  }
+}

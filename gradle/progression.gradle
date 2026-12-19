@@ -1,0 +1,43 @@
+import groovy.json.JsonSlurper
+
+tasks.register('verifyProgression') {
+    def recipes = file('src/main/resources/data/arcanemetallurgy/recipes')
+    inputs.dir(recipes)
+    doLast {
+        def keys = 'FCONRQDPG'
+        def vanilla = 'iron_ingot copper_ingot gold_ingot netherite_ingot redstone quartz diamond piston glass'.split(' ')
+        def ids = [:], costs = [:]
+        vanilla.eachWithIndex { v,i ->
+            ids[keys[i]] = 'minecraft:'+v
+            costs[keys[i]] = [(keys[i]):1]
+        }
+        def names = 'frame motor basic advanced elite coil catalyst crusher separator refiner extractor mixer speed efficiency parallel1 parallel2 parallel3 parallel4'.split(' ')
+        def patterns = ['FCFC CFCF',' F CRC F ',' C RQR C ',' O DBD O ',' Q DVD Q ',' C CFC R ',' Q RDR Q ','FPFBEMFPC','FBFMKMCCC','GDGVSVGDG','HDHLTLONO','G GMEMCBC',' R QMQ R ',' O HBH O ',' F BEB F ',' O V1V O ',' D H2H V ',' D L3L N ']
+        def seen = [] as Set
+        names.eachWithIndex { name,i ->
+            def recipe = new JsonSlurper().parse(new File(recipes,name+'.json'))
+            assert recipe.type == (i in 8..10 ? 'arcanemetallurgy:evolution' : 'minecraft:crafting_shaped')
+            assert recipe.result.item == 'arcanemetallurgy:'+name
+            assert recipe.result.getOrDefault('count',1)==1
+            assert recipe.pattern.size()==3 && recipe.pattern.every { it.size()==3 }
+            def grid = recipe.pattern.join('')
+            assert grid==patterns[i]
+            assert !seen.contains(grid)
+            seen.add(grid)
+            seen.add(recipe.pattern.collect { it.reverse() }.join(''))
+            def total = [:]
+            grid.toList().findAll { it!=' ' }.each { symbol ->
+                assert ids.containsKey(symbol) && recipe.key[symbol].item==ids[symbol]
+                costs[symbol].each { k,v -> total[k]=total.getOrDefault(k,0)+v }
+            }
+            def key = 'EMBVLH!KST@#%&1234'[i]
+            ids[key]=recipe.result.item
+            costs[key]=total
+        }
+        assert costs.K==[F:9,C:9,R:3,Q:1,P:2]
+        assert costs['@']==[F:17,C:32,O:10,N:1,D:15,R:17,Q:10,G:4,P:2]
+        assert costs['4'].D==16 && costs['4'].N==1
+        println '18 industrial recipes OK'
+    }
+}
+check.dependsOn verifyProgression

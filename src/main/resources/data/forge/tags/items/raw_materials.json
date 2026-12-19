@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "arcanemetallurgy:raw_tin",
+    "arcanemetallurgy:raw_aluminum",
+    "arcanemetallurgy:raw_lead",
+    "arcanemetallurgy:raw_silver",
+    "arcanemetallurgy:raw_bismuth",
+    "arcanemetallurgy:raw_mercury",
+    "arcanemetallurgy:raw_titanium",
+    "arcanemetallurgy:raw_tungsten",
+    "arcanemetallurgy:raw_platinum"
+  ]
+}

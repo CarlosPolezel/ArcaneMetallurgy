@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " O ",
+    "V1V",
+    " O "
+  ],
+  "key": {
+    "1": {
+      "item": "arcanemetallurgy:parallel1"
+    },
+    "O": {
+      "item": "minecraft:gold_ingot"
+    },
+    "V": {
+      "item": "arcanemetallurgy:advanced"
+    }
+  },
+  "result": {
+    "item": "arcanemetallurgy:parallel2"
+  }
+}

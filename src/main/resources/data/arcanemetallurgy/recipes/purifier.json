@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C",
+    "X",
+    "E"
+  ],
+  "key": {
+    "C": {
+      "item": "arcanemetallurgy:basic"
+    },
+    "X": {
+      "item": "minecraft:cauldron"
+    },
+    "E": {
+      "item": "arcanemetallurgy:frame"
+    }
+  },
+  "result": {
+    "item": "arcanemetallurgy:purifier"
+  }
+}

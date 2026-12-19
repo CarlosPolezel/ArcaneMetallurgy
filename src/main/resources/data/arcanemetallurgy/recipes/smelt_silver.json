@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "arcanemetallurgy:silver_dust"
+  },
+  "result": "arcanemetallurgy:silver_ingot",
+  "experience": 0,
+  "cookingtime": 200
+}

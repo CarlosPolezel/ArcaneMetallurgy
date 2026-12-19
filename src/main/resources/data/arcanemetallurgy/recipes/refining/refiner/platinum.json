@@ -1,0 +1,12 @@
+{
+  "type": "arcanemetallurgy:refining",
+  "tier": "refiner",
+  "input": {
+    "tag": "forge:raw_materials/platinum"
+  },
+  "result": {
+    "item": "arcanemetallurgy:platinum_dust"
+  },
+  "ingot": "arcanemetallurgy:platinum_ingot",
+  "priority": 0
+}

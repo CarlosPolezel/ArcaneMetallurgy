@@ -1,0 +1,12 @@
+{
+  "type": "arcanemetallurgy:refining",
+  "tier": "refiner",
+  "input": {
+    "tag": "forge:raw_materials/silver"
+  },
+  "result": {
+    "item": "arcanemetallurgy:silver_dust"
+  },
+  "ingot": "arcanemetallurgy:silver_ingot",
+  "priority": 0
+}

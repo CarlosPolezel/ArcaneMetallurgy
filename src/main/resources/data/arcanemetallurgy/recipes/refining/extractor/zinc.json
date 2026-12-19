@@ -1,0 +1,22 @@
+{
+  "type": "arcanemetallurgy:refining",
+  "tier": "extractor",
+  "input": {
+    "tag": "forge:raw_materials/zinc"
+  },
+  "result": {
+    "item": "create:zinc_dust"
+  },
+  "ingot": "create:zinc_ingot",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "create:zinc_dust"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "create:zinc_ingot"
+    }
+  ],
+  "priority": 0
+}

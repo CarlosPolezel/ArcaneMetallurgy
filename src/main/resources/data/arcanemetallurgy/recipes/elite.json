@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " Q ",
+    "DVD",
+    " Q "
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    },
+    "V": {
+      "item": "arcanemetallurgy:advanced"
+    }
+  },
+  "result": {
+    "item": "arcanemetallurgy:elite"
+  }
+}

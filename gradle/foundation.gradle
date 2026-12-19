@@ -1,0 +1,59 @@
+import groovy.json.JsonSlurper
+import javax.imageio.ImageIO
+
+tasks.register('verifyFoundation') {
+    def root = file('src/main/resources')
+    inputs.dir(root)
+    doLast {
+        def assets = new File(root,'assets/arcanemetallurgy')
+        def json = { File f -> new JsonSlurper().parse(f,'UTF-8') }
+        def en = json(new File(assets,'lang/en_us.json'))
+        def pt = json(new File(assets,'lang/pt_br.json'))
+        assert en.keySet()==pt.keySet()
+        assert (en.values()+pt.values()).every { it.trim() }
+        def items = fileTree(new File(assets,'models/item')).matching { include '*.json' }.files
+        def forms=items.findAll { it.name ==~ /.*_relic_[1-4]\.json/ }
+        assert forms.size()==48 && items.size()==106+forms.size()
+        items.each { f ->
+            def name=(f.name - '.json').replaceFirst(/_relic_[1-4]$/, '_relic')
+            if(name.endsWith('_relic') && !forms.contains(f)){
+                def overrides=json(f).overrides
+                assert overrides.size()==4
+                overrides.each { o -> assert new File(assets,'models/'+o.model.split(':')[1]+'.json').isFile() }
+            }
+            assert en.containsKey('item.arcanemetallurgy.'+name) || en.containsKey('block.arcanemetallurgy.'+name)
+        }
+        def states = new File(assets,'blockstates').listFiles().findAll { it.name.endsWith('.json') }
+        assert states.size()==26 && states.count { it.name.endsWith('_ore.json') }==18
+        states.each { f ->
+            def variants=json(f).variants
+            if(f.name.endsWith('_ore.json')){
+                assert variants.size()==1 && variants[''].model=='arcanemetallurgy:block/'+(f.name-'.json')
+                return
+            }
+            assert variants.size()==8
+            ['north','east','south','west'].each { side ->
+                [true,false].each { active ->
+                    def model=variants["active=${active},facing=${side}".toString()].model
+                    assert new File(assets,'models/'+model.split(':')[1]+'.json').isFile()
+                }
+            }
+        }
+        fileTree(new File(assets,'models')).matching { include '**/*.json' }.each { f ->
+            def model=json(f)
+            if(model.parent?.startsWith('arcanemetallurgy:'))
+                assert new File(assets,'models/'+model.parent.split(':')[1]+'.json').isFile()
+            model.textures?.values()?.each { t ->
+                if(t.startsWith('arcanemetallurgy:'))
+                    assert new File(assets,'textures/'+t.split(':')[1]+'.png').isFile()
+            }
+        }
+        def png=fileTree(assets).matching { include '**/*.png' }.files
+        png.each { f ->
+            def img=ImageIO.read(f)
+            assert img.width==16 && img.height==16
+        }
+        println "Foundation OK: ${items.size()-forms.size()} items, ${forms.size()} forms, ${states.size()} blocks, ${png.size()} PNG, ${en.size()} keys"
+    }
+}
+check.dependsOn verifyFoundation

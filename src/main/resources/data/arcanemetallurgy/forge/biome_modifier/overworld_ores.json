@@ -1,0 +1,16 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "arcanemetallurgy:tin_ore",
+    "arcanemetallurgy:aluminum_ore",
+    "arcanemetallurgy:lead_ore",
+    "arcanemetallurgy:silver_ore",
+    "arcanemetallurgy:bismuth_ore",
+    "arcanemetallurgy:mercury_ore",
+    "arcanemetallurgy:titanium_ore",
+    "arcanemetallurgy:tungsten_ore",
+    "arcanemetallurgy:platinum_ore"
+  ],
+  "step": "underground_ores"
+}

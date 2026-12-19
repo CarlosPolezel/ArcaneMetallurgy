@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "arcanemetallurgy:gold_relic",
+    "arcanemetallurgy:mercury_relic",
+    "arcanemetallurgy:copper_relic",
+    "arcanemetallurgy:titanium_relic",
+    "arcanemetallurgy:silver_relic",
+    "arcanemetallurgy:iron_relic",
+    "arcanemetallurgy:tin_relic",
+    "arcanemetallurgy:lead_relic",
+    "arcanemetallurgy:aluminum_relic",
+    "arcanemetallurgy:bismuth_relic",
+    "arcanemetallurgy:platinum_relic",
+    "arcanemetallurgy:tungsten_relic"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "arcanemetallurgy:bismuth_dust"
+  },
+  "result": "arcanemetallurgy:bismuth_ingot",
+  "experience": 0,
+  "cookingtime": 200
+}

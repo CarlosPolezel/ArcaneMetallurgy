@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FPF",
+    "BEM",
+    "FPC"
+  ],
+  "key": {
+    "B": {
+      "item": "arcanemetallurgy:basic"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "E": {
+      "item": "arcanemetallurgy:frame"
+    },
+    "F": {
+      "item": "minecraft:iron_ingot"
+    },
+    "M": {
+      "item": "arcanemetallurgy:motor"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    }
+  },
+  "result": {
+    "item": "arcanemetallurgy:crusher"
+  }
+}

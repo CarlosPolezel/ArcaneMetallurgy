@@ -1,0 +1,22 @@
+{
+  "type": "arcanemetallurgy:refining",
+  "tier": "extractor",
+  "input": {
+    "tag": "forge:raw_materials/osmium"
+  },
+  "result": {
+    "item": "mekanism:dust_osmium"
+  },
+  "ingot": "mekanism:ingot_osmium",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "mekanism:dust_osmium"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "mekanism:ingot_osmium"
+    }
+  ],
+  "priority": 0
+}

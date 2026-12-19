@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G G",
+    "MEM",
+    "CBC"
+  ],
+  "key": {
+    "B": {
+      "item": "arcanemetallurgy:basic"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "E": {
+      "item": "arcanemetallurgy:frame"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "M": {
+      "item": "arcanemetallurgy:motor"
+    }
+  },
+  "result": {
+    "item": "arcanemetallurgy:mixer"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "arcanemetallurgy:refining",
+  "tier": "crusher",
+  "input": {
+    "tag": "forge:raw_materials/mercury"
+  },
+  "result": {
+    "item": "arcanemetallurgy:mercury_dust"
+  },
+  "ingot": "arcanemetallurgy:mercury_ingot",
+  "priority": 0
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": [
+    {
+      "item": "arcanemetallurgy:raw_aluminum"
+    },
+    {
+      "item": "arcanemetallurgy:aluminum_ore"
+    },
+    {
+      "item": "arcanemetallurgy:deepslate_aluminum_ore"
+    }
+  ],
+  "result": "arcanemetallurgy:aluminum_ingot",
+  "experience": 0.7,
+  "cookingtime": 200
+}

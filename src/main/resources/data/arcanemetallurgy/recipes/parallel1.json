@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " F ",
+    "BEB",
+    " F "
+  ],
+  "key": {
+    "B": {
+      "item": "arcanemetallurgy:basic"
+    },
+    "E": {
+      "item": "arcanemetallurgy:frame"
+    },
+    "F": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "arcanemetallurgy:parallel1"
+  }
+}

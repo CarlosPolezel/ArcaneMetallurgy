@@ -1,0 +1,94 @@
+plugins {
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+group = 'dev.arcanemetallurgy'
+version = '0.2.1-alpha'
+base.archivesName = 'arcanemetallurgy'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+def smoke = providers.gradleProperty('foundationSmoke').isPresent()
+if (smoke) sourceSets.main.java.srcDir 'src/smoke/java'
+processResources {
+    inputs.property 'modVersion', project.version
+    filesMatching('META-INF/mods.toml') { expand(modVersion: project.version) }
+}
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        configureEach {
+            if(project.hasProperty('withCurios')){
+                property 'mixin.env.remapRefMap','true'
+                property 'mixin.env.refMapRemappingFile',project.file('build/createSrgToMcp/output.srg').absolutePath
+            }
+            workingDirectory project.file('run')
+            mods { arcanemetallurgy { source sourceSets.main } }
+        }
+        client {
+            if (smoke) workingDirectory project.file('run-smoke/client')
+            if (smoke && project.hasProperty('checkLife')) {
+                workingDirectory project.file('run-smoke/life')
+                property 'am.checkLife','true'
+            }
+            if (project.hasProperty('checkPanels')) {
+                workingDirectory project.file('run-smoke/panels')
+                property 'am.checkPanels','true'
+                args '--width','1440','--height','1000'
+            }
+        }
+        server {
+            args '--nogui'
+            if (smoke) {
+                workingDirectory project.file('run-smoke/server')
+                args '--port', '0'
+                if(project.hasProperty('checkOres')){
+                    property 'am.checkOres','true'
+                    args '--world','ores-'+System.currentTimeMillis()
+                }
+                if(project.hasProperty('labMode')){
+                    def mode=project.property('labMode')
+                    if(!(mode in ['bench','save','restore'])) throw new GradleException('Unknown labMode')
+                    property 'am.labMode',mode
+                    args '--world',mode=='bench'?'am-lab-load':'am-lab-restart'
+                }
+            }
+        }
+        gameTestServer { property 'forge.enabledGameTestNamespaces','arcanemetallurgy' }
+    }
+}
+repositories {
+    maven {
+        url = uri(findProperty('jeiRepo') ?: 'https://maven.theillusivec4.top/')
+        content { includeGroup 'top.theillusivec4.curios' }
+        metadataSources { artifact() }
+    }
+    maven {
+        url = uri(findProperty('jeiRepo') ?: 'https://maven.blamejared.com')
+        content { includeGroup 'mezz.jei' }
+        metadataSources { artifact() }
+    }
+}
+dependencies {
+    def curios = 'top.theillusivec4.curios:curios-forge:5.14.1+1.20.1'
+    compileOnly(curios) { transitive = false }
+    if(project.hasProperty('withCurios')) runtimeOnly(fg.deobf(curios)) { transitive = false }
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.28'
+    def jei = 'mezz.jei:jei-1.20.1-forge:15.20.0.106'
+    compileOnly(jei) { transitive = false }
+    if (providers.gradleProperty('withJei').isPresent()) {
+        runtimeOnly(fg.deobf(jei)) { transitive = false }
+    }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+jar {
+    exclude '**/*Smoke*.class', '**/*Checks*.class', 'data/arcanemetallurgy/structures/empty.nbt'
+    from('LICENSE') { into 'META-INF' }
+    finalizedBy 'reobfJar'
+}
+tasks.register('verifyBalance', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.arcanemetallurgy.BalanceTest'
+}
+check.dependsOn verifyBalance
+apply from: 'gradle/progression.gradle'
+apply from: 'gradle/foundation.gradle'

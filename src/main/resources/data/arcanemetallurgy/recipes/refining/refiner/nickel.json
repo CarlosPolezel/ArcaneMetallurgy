@@ -1,0 +1,22 @@
+{
+  "type": "arcanemetallurgy:refining",
+  "tier": "refiner",
+  "input": {
+    "tag": "forge:raw_materials/nickel"
+  },
+  "result": {
+    "item": "thermal:nickel_dust"
+  },
+  "ingot": "thermal:nickel_ingot",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "thermal:nickel_dust"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "thermal:nickel_ingot"
+    }
+  ],
+  "priority": 0
+}

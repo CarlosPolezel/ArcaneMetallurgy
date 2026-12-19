@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "active=false,facing=north": {
+      "model": "arcanemetallurgy:block/separator",
+      "y": 0
+    },
+    "active=false,facing=east": {
+      "model": "arcanemetallurgy:block/separator",
+      "y": 90
+    },
+    "active=false,facing=south": {
+      "model": "arcanemetallurgy:block/separator",
+      "y": 180
+    },
+    "active=false,facing=west": {
+      "model": "arcanemetallurgy:block/separator",
+      "y": 270
+    },
+    "active=true,facing=north": {
+      "model": "arcanemetallurgy:block/separator_on",
+      "y": 0
+    },
+    "active=true,facing=east": {
+      "model": "arcanemetallurgy:block/separator_on",
+      "y": 90
+    },
+    "active=true,facing=south": {
+      "model": "arcanemetallurgy:block/separator_on",
+      "y": 180
+    },
+    "active=true,facing=west": {
+      "model": "arcanemetallurgy:block/separator_on",
+      "y": 270
+    }
+  }
+}

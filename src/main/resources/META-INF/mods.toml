@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="MIT"
+[[mods]]
+modId="arcanemetallurgy"
+version="${modVersion}"
+displayName="Arcane Metallurgy"
+description="Industrial ore processing and alchemical metallurgy."
+[[dependencies.arcanemetallurgy]]
+modId="forge"
+mandatory=true
+versionRange="[47,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.arcanemetallurgy]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.arcanemetallurgy]]
+modId="curios"
+mandatory=false
+versionRange="[5.14.1,6)"
+ordering="AFTER"
+side="BOTH"
